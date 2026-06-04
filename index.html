@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="高子墨的学术个人主页，展示研究兴趣、项目经历、写作成果与联系方式。" />
+    <title>高子墨 | 学术个人主页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <canvas class="network-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-light" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span class="brand-mark">GZ</span>
+        <span>Gao Zimo</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#research">研究</a>
+        <a href="#publications">成果</a>
+        <a href="#projects">项目</a>
+        <a href="#methods">方法</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="切换深浅色主题">
+        <span aria-hidden="true">◐</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Academic Portfolio</p>
+          <h1>高子墨</h1>
+          <p class="hero-text">
+            关注人机交互、数据可视化、智能系统与数字媒体方向。这里整理了我的研究兴趣、项目经历、写作成果与持续探索。
+          </p>
+          <div class="hero-meta" aria-label="学术身份信息">
+            <span>Student / Researcher</span>
+            <span>HCI · Visualization · AI Tools</span>
+            <span>GitHub Pages Ready</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button primary" href="#research">研究方向</a>
+            <a class="button secondary" href="#contact">联系我</a>
+          </div>
+        </div>
+        <figure class="hero-visual tilt-card" aria-label="学术工作台插画">
+          <div class="visual-badge badge-one">HCI</div>
+          <div class="visual-badge badge-two">VIS</div>
+          <div class="visual-badge badge-three">AI</div>
+          <img src="./assets/hero-workspace.svg" alt="抽象的论文、图表和研究工作台界面" />
+        </figure>
+      </section>
+
+      <section class="section intro-strip reveal" aria-label="学术摘要">
+        <div>
+          <span class="stat">Research</span>
+          <span>人机交互与智能工具</span>
+        </div>
+        <div>
+          <span class="stat">Projects</span>
+          <span>原型系统与可视化实践</span>
+        </div>
+        <div>
+          <span class="stat">Writing</span>
+          <span>论文、报告与研究整理</span>
+        </div>
+      </section>
+
+      <section class="section research-section reveal" id="research">
+        <div class="section-heading">
+          <p class="eyebrow">Research Interests</p>
+          <h2>研究方向</h2>
+          <p>点击下方标签查看不同研究主题的摘要、方法和可替换的项目线索。</p>
+        </div>
+
+        <div class="research-tabs" role="tablist" aria-label="研究方向">
+          <button class="tab is-active" type="button" data-topic="hci">人机交互</button>
+          <button class="tab" type="button" data-topic="vis">数据可视化</button>
+          <button class="tab" type="button" data-topic="ai">AI 学习工具</button>
+        </div>
+
+        <div class="research-detail" aria-live="polite">
+          <div>
+            <p class="detail-index" id="detail-index">01</p>
+            <h3 id="detail-title">人机交互与用户体验</h3>
+            <p id="detail-body">
+              关注复杂信息如何通过清晰的界面、交互流程和反馈机制被用户理解与使用。
+            </p>
+          </div>
+          <ul class="detail-list" id="detail-list">
+            <li>可用性测试</li>
+            <li>任务流程分析</li>
+            <li>界面原型评估</li>
+          </ul>
+        </div>
+        <div class="research-map" aria-label="研究主题关系图">
+          <span class="map-node node-main">Gao Zimo</span>
+          <span class="map-node node-a">HCI</span>
+          <span class="map-node node-b">Visualization</span>
+          <span class="map-node node-c">AI Tools</span>
+          <span class="map-node node-d">Prototype</span>
+        </div>
+      </section>
+
+      <section class="section reveal" id="publications">
+        <div class="section-heading">
+          <p class="eyebrow">Publications & Writing</p>
+          <h2>成果与写作</h2>
+          <p>点击条目可展开摘要。没有正式论文时，可以放课程报告、调研文章、竞赛文档或项目白皮书。</p>
+        </div>
+        <div class="publication-list">
+          <article class="publication is-open">
+            <button class="publication-head" type="button">
+              <span class="pub-year">2026</span>
+              <span>
+                <strong>AI 辅助学习系统的交互设计研究</strong>
+                <small>高子墨 · Research Note</small>
+              </span>
+              <span class="pub-toggle">-</span>
+            </button>
+            <div class="publication-body">
+              围绕学习任务拆解、反馈机制和认知负荷控制，分析 AI 工具在学习场景中的可用性问题。
+            </div>
+          </article>
+          <article class="publication">
+            <button class="publication-head" type="button">
+              <span class="pub-year">2025</span>
+              <span>
+                <strong>面向个人知识管理的数据可视化原型</strong>
+                <small>高子墨 · Prototype Report</small>
+              </span>
+              <span class="pub-toggle">+</span>
+            </button>
+            <div class="publication-body">
+              设计一个用于整理阅读笔记、主题关系和项目进度的可视化界面原型，并评估信息层级是否清晰。
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Selected Projects</p>
+          <h2>项目经历</h2>
+          <p>切换项目视角，快速查看“问题、方法、产出”三个层面的描述。</p>
+        </div>
+
+        <div class="project-switcher" role="tablist" aria-label="项目视角">
+          <button class="chip is-active" type="button" data-view="problem">问题</button>
+          <button class="chip" type="button" data-view="method">方法</button>
+          <button class="chip" type="button" data-view="output">产出</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card tilt-card" data-problem="如何让个人研究资料更系统地呈现。" data-method="以学术主页结构组织研究、成果、项目和联系方式。" data-output="一个可部署到 GitHub Pages 的静态学术主页。">
+            <div class="project-media media-one"></div>
+            <div class="project-content">
+              <p class="project-type">Web Archive</p>
+              <h3>学术个人主页</h3>
+              <p class="project-summary">如何让个人研究资料更系统地呈现。</p>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card" data-problem="学习计划容易分散，缺少可追踪的反馈。" data-method="通过任务拆解、进度追踪和复盘机制组织学习流程。" data-output="学习计划管理工具的信息架构和交互原型。">
+            <div class="project-media media-two"></div>
+            <div class="project-content">
+              <p class="project-type">Prototype Study</p>
+              <h3>学习计划管理工具</h3>
+              <p class="project-summary">学习计划容易分散，缺少可追踪的反馈。</p>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card" data-problem="复杂信息在网页端阅读成本较高。" data-method="使用图表、网格、注释和叙事结构组织信息。" data-output="一组信息可视化页面实验和交互片段。">
+            <div class="project-media media-three"></div>
+            <div class="project-content">
+              <p class="project-type">Visualization</p>
+              <h3>信息可视化实验</h3>
+              <p class="project-summary">复杂信息在网页端阅读成本较高。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section reveal" id="methods">
+        <div class="section-heading">
+          <p class="eyebrow">Methods & Skills</p>
+          <h2>方法与能力</h2>
+        </div>
+        <div class="skills-grid">
+          <article>
+            <h3>Research</h3>
+            <p>文献调研、问题定义、竞品分析、访谈与观察。</p>
+          </article>
+          <article>
+            <h3>Design</h3>
+            <p>信息架构、界面原型、视觉层级、交互流程。</p>
+          </article>
+          <article>
+            <h3>Development</h3>
+            <p>HTML、CSS、JavaScript、响应式页面与原型实现。</p>
+          </article>
+          <article>
+            <h3>Communication</h3>
+            <p>研究报告、项目展示、学术写作和演示表达。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section reveal" id="about">
+        <div class="portrait tilt-card" aria-hidden="true">高</div>
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2>关于高子墨</h2>
+          <p>
+            我关注技术、设计与学习方式之间的关系，喜欢把抽象问题转化为可观察、可验证、可迭代的原型和研究材料。
+          </p>
+          <p>
+            这里可以补充更具体的教育背景、导师课题、实验室经历、竞赛项目、论文链接或简历下载地址。
+          </p>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>联系与合作</h2>
+          <p>欢迎围绕研究项目、课程合作、原型设计、前端实现或学术交流联系我。</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:your-email@example.com">your-email@example.com</a>
+          <a href="https://github.com/your-username">github.com/your-username</a>
+          <a href="#top">返回顶部</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> 高子墨</span>
+      <span>Built for GitHub Pages</span>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
